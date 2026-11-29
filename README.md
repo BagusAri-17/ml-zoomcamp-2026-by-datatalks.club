@@ -20,7 +20,7 @@
 | 04 | Evaluation Metrics for Classification | 19 Oct 2026 | ✅ | [HW04](./04-evaluation/) |
 | 05 | Deploying Machine Learning Models | 26 Oct 2026 | ✅ | [HW05](./05-deployment/) |
 | 06 | Decision Trees and Ensemble Learning | 02 Nov 2026 | ✅ | [HW06](./06-trees/) |
-| 08 | Neural Networks and Deep Learning | 30 Nov 2026 | ⏳ | [HW08](./hw08/) |
+| 08 | Neural Networks and Deep Learning | 30 Nov 2026 | ✅ | [HW08](./08-deep-learning/) |
 | 09 | Serverless Deep Learning | 07 Dec 2026 | ⏳ | [HW09](./hw09/) |
 | 10 | Kubernetes | 14 Dec 2026 | ⏳ | [HW10](./hw10/) |
 
@@ -30,7 +30,7 @@
 
 | # | Project | Deadline | Status | Solution |
 |---|---------|----------|--------|----------|
-| — | Midterm Project | 16 Nov 2026 | ⏳ | [Midterm](./midterm/) |
+| — | Midterm Project | 16 Nov 2026 | ✅ | [Midterm](https://github.com/BagusAri-17/ml-zoomcamp-midterm-project-2026-by-datatalks.club) |
 | — | Capstone 1 | 04 Jan 2027 | ⏳ | [Capstone 1](./capstone1/) |
 | — | Capstone 2 | 18 Jan 2027 | ⏳ | [Capstone 2](./capstone2/) |
 
