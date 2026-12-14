@@ -1,3 +1,7 @@
 .venv/
+__pycache__/
 08-deep-learning/data/
 08-deep-learning/history_*.json
+09-serverless/hair_classifier_v1.onnx
+09-serverless/hair_classifier_v1.onnx.data
+09-serverless/sample.jpeg

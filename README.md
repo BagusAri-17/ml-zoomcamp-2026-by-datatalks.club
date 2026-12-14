@@ -21,8 +21,8 @@
 | 05 | Deploying Machine Learning Models | 26 Oct 2026 | ✅ | [HW05](./05-deployment/) |
 | 06 | Decision Trees and Ensemble Learning | 02 Nov 2026 | ✅ | [HW06](./06-trees/) |
 | 08 | Neural Networks and Deep Learning | 30 Nov 2026 | ✅ | [HW08](./08-deep-learning/) |
-| 09 | Serverless Deep Learning | 07 Dec 2026 | ⏳ | [HW09](./hw09/) |
-| 10 | Kubernetes | 14 Dec 2026 | ⏳ | [HW10](./hw10/) |
+| 09 | Serverless Deep Learning | 07 Dec 2026 | ✅ | [HW09](./09-serverless/) |
+| 10 | Kubernetes | 14 Dec 2026 | ✅ | [HW10](./10-kubernetes/) |
 
 ---
 
